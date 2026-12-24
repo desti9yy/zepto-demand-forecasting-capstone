@@ -4,6 +4,15 @@ Forecast of SKU-level weekly demand for one Mumbai dark-store cluster for
 weeks 145–148 (6 October – 2 November 2025), the four weeks around Diwali,
 with an honest error statement from backtesting.
 
+In this project I cleaned the raw daily sales data (Part A), built the
+baseline-plus-festival-multiplier forecast in Python and SQL (Part B),
+backtested it at three past origins to measure its error honestly
+(Part C), audited a supplied AI draft and found five defects in it
+(Part D), and wrote the decision memo, model card and cold-start
+forecast (Part E). Every number in this README comes from running the
+scripts in the order given in E5, and I verified each one against the
+brief's acceptance criteria.
+
 ## A3. Data-quality log
 
 `clean_data.py` reads `data/raw_daily_sales.csv` (30,374 rows, 96 distinct
